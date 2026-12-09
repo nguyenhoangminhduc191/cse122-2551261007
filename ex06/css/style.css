@@ -72,5 +72,6 @@ tbody td:last-child {
   .cot-anh img {
     max-width: 220px;
     margin: 0 auto;
+    mix-blend-mode: multiply;
   }
 }
