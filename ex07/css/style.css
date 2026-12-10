@@ -26,3 +26,66 @@ body {
     padding: 7px;
     text-align: center;
 }
+.dai-chinh h1{
+    font-size: 22px;
+    font-weight: 700;
+}
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 24px;
+  padding: 24px 28px 32px;
+  align-items: start;
+}
+
+.vach-ngan {
+  background-color: #dcdcdc;
+  align-self: stretch;
+  min-height: 220px;
+}
+
+.anh-sp {
+  float: right;
+  width: 175px;
+  max-width: 45%;
+  height: auto;
+  margin: 0 0 12px 14px;
+}
+.tieu-de-muc {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #C8102E;
+}
+.tieu-de-muc::before {
+  content: "□ ";
+  font-weight: normal;
+}
+.ds-km {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  list-style-type: disc;
+}
+.ds-km li {
+  margin-bottom: 6px;
+}
+@media (max-width: 720px) {
+  .than-bai {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+  .vach-ngan {
+    width: 100%;
+    height: 1px;
+    min-height: 1px;
+  }
+  .anh-sp {
+    float: none;
+    display: block;
+    max-width: 200px;
+    margin: 0 auto 14px;
+  }
+}
