@@ -34,13 +34,16 @@ header {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
   gap: 24px;
-  padding: 24px 28px 32px;
+  padding: 24px 28px 16px;
   align-items: start;
 }
 .vach-ngan {
   background-color: #dcdcdc;
   align-self: stretch;
   min-height: 220px;
+}
+.cach-thuc {
+  padding: 8px 28px 28px;
 }
 .anh-sp {
   float: right;
