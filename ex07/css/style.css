@@ -2,7 +2,7 @@
     box-sizing: border-box;
 }
 body {
-    margin:0;
+    margin: 0;
     padding: 28px 16px;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #e8ecef;
@@ -10,6 +10,7 @@ body {
 }
 .khung-km {
     width: 860px;
+    margin: 0 auto;
     background-color: #FFFFFF;
     box-shadow: 0 12px 30px rgba(0,0,0,0.15);
 }
@@ -25,9 +26,11 @@ body {
     font-weight: 700;
     padding: 7px;
     text-align: center;
+    font-size: 14px;
 }
 .dai-chinh h1{
     font-size: 22px;
+    margin:0;
     font-weight: 700;
 }
 .than-bai {
