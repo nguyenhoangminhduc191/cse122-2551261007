@@ -1,0 +1,153 @@
+:root {
+  --page-bg: #0b0f13;
+  --panel-bg: #1c2226;
+  --btn-bg: #2a3239;
+  --btn-hover: #37414a;
+  --btn-active: #0d6efd;
+  --text-light: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--page-bg);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-light);
+}
+
+.phong-thi-nghiem {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.khung-anh {
+  width: 100%;
+  max-width: 440px;
+  padding: 26px 24px 22px;
+  background-color: var(--panel-bg);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+#anh-mau {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.chu-anh-kim {
+  margin: 14px 0 0;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 700;
+  background: linear-gradient(90deg, #fff3b0 0%, #f5c542 40%, #d4a017 70%, #fff3b0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 720px;
+}
+
+.nut {
+  padding: 8px 14px;
+  border: 1px solid #3c4650;
+  border-radius: 6px;
+  background-color: var(--btn-bg);
+  color: var(--text-light);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.nut:hover {
+  background-color: var(--btn-hover);
+}
+
+.nut.active {
+  background-color: var(--btn-active);
+  border-color: var(--btn-active);
+  color: #ffffff;
+}
+
+.svg-an {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* 13 hiệu ứng CSS3 & SVG Filter */
+.fx-gray {
+  filter: grayscale(1);
+}
+
+.fx-xray {
+  filter: invert(1) grayscale(1);
+}
+
+.fx-invert {
+  filter: invert(1);
+}
+
+.fx-fliph {
+  transform: scaleX(-1);
+}
+
+.fx-flipv {
+  transform: scaleY(-1);
+}
+
+.fx-glow {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+
+.fx-shadow {
+  filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+.fx-bold-shadow {
+  filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.95));
+}
+
+.fx-drop-shadow {
+  filter: drop-shadow(12px 14px 10px rgba(0, 0, 0, 0.65));
+}
+
+.fx-blur {
+  filter: blur(3px);
+}
+
+.fx-wave {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+
+.fx-mask {
+  filter: contrast(1.8) brightness(0.85);
+}
+
+.fx-alpha {
+  filter: opacity(0.4);
+}
