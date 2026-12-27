@@ -1,0 +1,142 @@
+:root {
+  --red: #C62828;
+  --blue: #1565C0;
+  --btn-bg: #4f6775;
+  --btn-hover: #3c505c;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --white: #FFFFFF;
+  --border-light: #cccccc;
+  --text-dark: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #e8eef5;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  color: var(--text-dark);
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 24px;
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.14);
+}
+
+.to-lich {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  background-color: var(--white);
+  padding: 18px 16px 20px;
+  text-align: center;
+}
+
+.nam {
+  font-size: 14px;
+  color: var(--red);
+  margin-bottom: 4px;
+}
+
+.thang {
+  font-size: 18px;
+  color: var(--blue);
+  margin-bottom: 6px;
+}
+
+.ngay {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--red);
+  margin: 4px 0 6px;
+}
+
+.thu {
+  font-size: 18px;
+  color: var(--blue);
+}
+
+.chao {
+  margin: 16px 0;
+  text-align: center;
+  font-size: 17px;
+  font-style: italic;
+  color: var(--red);
+}
+
+#form-lich {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 12px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  background-color: var(--white);
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.o-nhap label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: var(--text-dark);
+}
+
+.o-nhap input {
+  width: 100%;
+  padding: 7px 6px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: var(--text-dark);
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.nut-in {
+  flex-shrink: 0;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--btn-bg);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.nut-in:hover {
+  background-color: var(--btn-hover);
+}
+
+.thong-bao {
+  margin: 10px 0 0;
+  min-height: 18px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12.5px;
+  color: var(--red);
+}
