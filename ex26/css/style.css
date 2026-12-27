@@ -1,0 +1,31 @@
+:root {
+  --page-bg: #f1f5f9;
+}
+
+body.bg-1 {
+  background-color: var(--page-bg);
+  min-height: 100vh;
+}
+
+.club-card {
+  max-width: 720px;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+}
+
+.form-field:has(.radio),
+.form-field:has(.check) {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-field:has(.radio) .form-label,
+.form-field:has(.check) .form-label {
+  margin-bottom: 0;
+  cursor: pointer;
+}
