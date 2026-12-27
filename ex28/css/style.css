@@ -1,0 +1,17 @@
+:root {
+  --surface-muted: #f1f5f9;
+}
+
+body.bg-1 {
+  background-color: var(--surface-muted);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
