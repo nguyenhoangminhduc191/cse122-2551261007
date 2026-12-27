@@ -1,0 +1,25 @@
+:root {
+  --surface-muted: #f1f5f9;
+}
+
+body.bg-1 {
+  background-color: var(--surface-muted);
+  min-height: 100vh;
+}
+
+.card-img-top {
+  height: 175px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.accordion-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+dialog.dialog {
+  width: min(520px, calc(100% - 2rem));
+  border-radius: 0.75rem;
+}
