@@ -1,0 +1,136 @@
+:root {
+  --bg-page: #fff7ed;
+  --card-bg: #ffffff;
+  --card-border: #fed7aa;
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --error-color: #dc2626;
+  --error-bg: #fef2f2;
+  --ok-color: #16a34a;
+  --ok-bg: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-page);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-main);
+}
+
+.khung-trang {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.the-dk {
+  width: 100%;
+  max-width: 560px;
+  padding: 28px 26px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+.dau-form {
+  margin-bottom: 20px;
+}
+
+.dau-form h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.dau-form p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 15px;
+  color: var(--text-main);
+  background-color: var(--card-bg);
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+input.loi {
+  border: 2px solid var(--error-color);
+  background-color: var(--error-bg);
+}
+
+input.ok {
+  border: 2px solid var(--ok-color);
+  background-color: var(--ok-bg);
+}
+
+.tb {
+  margin-top: 6px;
+  min-height: 18px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.tb.loi {
+  color: var(--error-color);
+}
+
+.tb.ok {
+  color: var(--ok-color);
+}
+
+.nut-dang-ky {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: var(--card-bg);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+  background-color: var(--accent-hover);
+}
+
+.thong-bao-tong {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ok-color);
+}
