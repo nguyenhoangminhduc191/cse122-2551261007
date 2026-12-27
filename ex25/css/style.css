@@ -1,0 +1,46 @@
+:root {
+  --surface-muted: #f1f5f9;
+}
+
+body.bg-1 {
+  background-color: var(--surface-muted);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main.container {
+  flex: 1 0 auto;
+}
+
+.card-img-top {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+  dialog.drawer#menu {
+    display: flex;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    width: auto;
+    max-width: none;
+    overflow: visible;
+  }
+
+  dialog.drawer#menu::backdrop {
+    display: none;
+  }
+
+  dialog.drawer#menu .drawer-header {
+    display: none;
+  }
+
+  dialog.drawer#menu .drawer-body {
+    padding: 0;
+  }
+}
