@@ -1,0 +1,17 @@
+:root {
+  --surface-muted: #f1f5f9;
+}
+
+body.bg-1 {
+  background-color: var(--surface-muted);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 960px;
+}
+
+.badge-lg {
+  font-size: 0.875rem;
+  padding: 0.45em 0.8em;
+}
